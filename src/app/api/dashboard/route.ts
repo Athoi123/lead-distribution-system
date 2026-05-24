@@ -20,6 +20,7 @@ import { seedDatabase } from "@/lib/allocation";
 import Provider from "@/lib/models/Provider";
 import LeadAssignment from "@/lib/models/LeadAssignment";
 import Service from "@/lib/models/Service";
+export const dynamic = 'force-dynamic';
 
 export async function GET() {
   try {
